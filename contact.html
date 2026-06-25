@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | HUMUS Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>HUMUS FASHION</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="cart.html" class="nav-link">Cart</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="page-hero">
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you. Reach out anytime.</p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-page">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <div class="contact-card">
+                    <h3>📧 Email</h3>
+                    <p>info@humusfashion.com</p>
+                </div>
+                <div class="contact-card">
+                    <h3>📞 Phone</h3>
+                    <p>+1 555 123 4567</p>
+                </div>
+                <div class="contact-card">
+                    <h3>📍 Address</h3>
+                    <p>HUMUS Fashion Wardrobe<br>Fashion Avenue<br>New York, USA</p>
+                </div>
+                <div class="contact-card">
+                    <h3>🕒 Working Hours</h3>
+                    <p>Monday – Saturday<br>9:00 AM – 8:00 PM</p>
+                </div>
+            </div>
+
+            <div class="contact-form-box">
+                <h2>Send Us A Message</h2>
+                <form class="contact-form" onsubmit="sendContactMessage(event)">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            <div class="faq-card">
+                <h3>🚚 Delivery Time</h3>
+                <p>Orders are delivered within 3–7 business days.</p>
+            </div>
+            <div class="faq-card">
+                <h3>🔄 Returns</h3>
+                <p>Easy 14-day return policy available.</p>
+            </div>
+            <div class="faq-card">
+                <h3>💳 Payments</h3>
+                <p>We accept all major cards and online payments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HUMUS Fashion</h3>
+                <p>Premium fashion designed for every occasion.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="collections.html">Collections</a></p>
+                <p><a href="cart.html">Cart</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <p>info@humusfashion.com</p>
+                <p>+333567677</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 HUMUS Fashion Wardrobe</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

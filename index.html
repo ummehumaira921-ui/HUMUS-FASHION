@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUMUS FASHION WARDROBE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <h1>HUMUS FASHION WARDROBE 💕</h1>
+    </div>
+
+    <!-- SALE BANNER -->
+    <div class="sale-banner">
+        ✦ SUMMER EDIT &nbsp;•&nbsp; UP TO 50% OFF &nbsp;•&nbsp; FREE SHIPPING ABOVE $100 ✦
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>HUMUS FASHION WARDROBE</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="#customize" class="nav-link">Customize</a></li>
+                <li><a href="#colors" class="nav-link">Colors</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="darkModeBtn" class="dark-btn" onclick="toggleTheme()">🌙</button>
+                <a href="cart.html" class="cart-link">
+                    <div class="cart-icon">
+                        <span class="cart-icon-emoji">🛍️</span>
+                        Cart
+                        <span class="cart-count">0</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO — split layout -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-eyebrow">New Season Wardrobe</span>
+            <h1 class="hero-title">Discover your<br>perfect style.</h1>
+            <p class="hero-text">
+                Explore trendy, casual, traditional and party wear designed to
+                make every moment feel personal, confident and unforgettable.
+            </p>
+            <div class="hero-buttons">
+                <a href="collections.html">
+                    <button class="btn-primary">Shop Collection &rarr;</button>
+                </a>
+                <button class="btn-secondary" onclick="document.getElementById('customize').scrollIntoView({behavior:'smooth'})">
+                    Customize Dress
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-image-panel">
+            <div class="hero-img-card">
+                <img
+                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900"
+                    alt="Fashion model in elegant dress">
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-num">4</span>
+                    <span class="hero-stat-label">Style Moods</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num">∞</span>
+                    <span class="hero-stat-label">Custom Looks</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+        <div class="modern-search">
+            <span class="search-icon">🔍</span>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search dresses, colors and collection moods"
+                onkeyup="searchProducts()">
+        </div>
+    </section>
+
+    <!-- FEATURED COLLECTIONS -->
+    <section class="collections">
+        <span class="section-eyebrow">Curated Edits</span>
+        <h2 class="section-title">Featured collections</h2>
+        <p class="section-subtitle">Four wardrobe moods shaped for everyday confidence, celebration, comfort and statement dressing.</p>
+
+        <div class="collection-grid">
+            <div class="collection-card">
+                <div class="card-img trendy-img"></div>
+                <div class="card-body">
+                    <h3>Trendy Vibes</h3>
+                    <p>Latest fashion trends for modern women.</p>
+                    <a href="collections.html"><button class="btn-secondary">Explore</button></a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-img traditional-img"></div>
+                <div class="card-body">
+                    <h3>Traditional Grace</h3>
+                    <p>Elegant ethnic outfits for every occasion.</p>
+                    <a href="collections.html"><button class="btn-secondary">Explore</button></a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-img casual-img"></div>
+                <div class="card-body">
+                    <h3>Casual Comfort</h3>
+                    <p>Relaxed styles for daily wear.</p>
+                    <a href="collections.html"><button class="btn-secondary">Explore</button></a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-img party-img"></div>
+                <div class="card-body">
+                    <h3>Party Glam</h3>
+                    <p>Stand out with premium party dresses.</p>
+                    <a href="collections.html"><button class="btn-secondary">Explore</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMIZE — dark berry section -->
+    <section id="customize" class="customize">
+        <div class="customize-container">
+            <div class="customize-preview">
+                <div class="dress-preview">
+                    <div id="dress-color" class="dress-shape"></div>
+                </div>
+                <p>Your Personalized Design Preview</p>
+            </div>
+
+            <div class="customize-options">
+                <span class="section-eyebrow" style="text-align:left;">Made For You</span>
+                <h2 class="customize-heading">Customize<br>your<br>dream dress</h2>
+                <p class="customize-desc">
+                    Choose the silhouette, neckline, sleeves, color and pattern.
+                    The experience now feels boutique, smooth and intentionally styled.
+                </p>
+                <div class="customize-pills">
+                    <div class="customize-pill">
+                        <span class="pill-icon">👗</span>
+                        <select id="dress-style" style="background:transparent;border:none;color:white;font-family:inherit;font-size:.9rem;outline:none;cursor:pointer;flex:1;">
+                            <option style="color:#333;">A-Line</option>
+                            <option style="color:#333;">Maxi</option>
+                            <option style="color:#333;">Saree</option>
+                            <option style="color:#333;">Straight</option>
+                            <option style="color:#333;">Fit &amp; Flare</option>
+                        </select>
+                    </div>
+                    <div class="customize-pill">
+                        <span class="pill-icon">🎨</span>
+                        <span style="flex:1;">Blush to bold tones</span>
+                        <input type="color" id="base-color" value="#ffb6d9" onchange="updateDressPreview()" style="width:28px;height:28px;border:none;background:none;cursor:pointer;border-radius:50%;overflow:hidden;">
+                    </div>
+                    <div class="customize-pill">
+                        <span class="pill-icon">🌸</span>
+                        <select id="pattern" style="background:transparent;border:none;color:white;font-family:inherit;font-size:.9rem;outline:none;cursor:pointer;flex:1;">
+                            <option style="color:#333;">Florals, dots, solids</option>
+                            <option style="color:#333;">Solid</option>
+                            <option style="color:#333;">Floral</option>
+                            <option style="color:#333;">Stripes</option>
+                            <option style="color:#333;">Polka Dots</option>
+                        </select>
+                    </div>
+                    <div class="customize-pill">
+                        <span class="pill-icon">🪡</span>
+                        <select id="neckline" style="background:transparent;border:none;color:white;font-family:inherit;font-size:.9rem;outline:none;cursor:pointer;flex:1;">
+                            <option style="color:#333;">Neckline and sleeves — Round</option>
+                            <option style="color:#333;">Square Neck</option>
+                            <option style="color:#333;">V-Neck</option>
+                        </select>
+                        <select id="sleeve" style="display:none;">
+                            <option>Sleeveless</option>
+                            <option>Short Sleeve</option>
+                            <option>Long Sleeve</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn-primary" onclick="addToCart()" style="align-self:flex-start;">
+                    Add Custom Dress To Cart
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLOR PALETTE -->
+    <section id="colors" class="color-palette">
+        <span class="section-eyebrow">Signature Palette</span>
+        <h2 class="section-title">Soft tones, strong presence</h2>
+        <div class="palette-container">
+            <div class="color-item">
+                <div class="color-box" style="background:#FFB6D9;"></div>
+                <p>Pastel Pink</p>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background:#FFD4E5;"></div>
+                <p>Light Pink</p>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background:#FFE4F0;"></div>
+                <p>Blush Rose</p>
+            </div>
+            <div class="color-item">
+                <div class="color-box" style="background:#5C0A2E;"></div>
+                <p>Runway Berry</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews">
+        <div class="reviews-inner">
+            <h2 class="section-title">What customers say</h2>
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>Beautiful collection and premium quality. The site feels as polished as the clothes.</p>
+                    <strong>Sarah</strong>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>My customized dress looked amazing, and the new motion makes browsing feel premium.</p>
+                    <strong>Emma</strong>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>Excellent service, fast delivery and a brand experience that now feels more luxurious.</p>
+                    <strong>Olivia</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HUMUS Fashion</h3>
+                <p>Modern fashion designed with elegance, confidence and comfort.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="collections.html">Collections</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="cart.html">Cart</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>info@humusfashion.com</p>
+                <p>+1 555 123 4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 HUMUS Fashion Wardrobe. All Rights Reserved.</div>
+    </footer>
+
+    <button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | HUMUS Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>HUMUS FASHION</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="collections.html" class="nav-link active">Collections</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="darkModeBtn" class="dark-btn" onclick="toggleTheme()">🌙</button>
+                <a href="cart.html" class="cart-link">
+                    <div class="cart-icon">
+                        <span class="cart-icon-emoji">🛍️</span>
+                        Cart
+                        <span class="cart-count">0</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Our Fashion Collections</h1>
+        <p>Browse trendy, traditional, casual and party wear designed to match every mood and occasion.</p>
+    </section>
+
+    <!-- CATEGORY BUTTONS -->
+    <section class="collection-categories">
+        <button class="btn-primary active-cat" onclick="showDresses('trendy',this)">Trendy</button>
+        <button class="btn-primary" onclick="showDresses('traditional',this)">Traditional</button>
+        <button class="btn-primary" onclick="showDresses('casual',this)">Casual</button>
+        <button class="btn-primary" onclick="showDresses('party',this)">Party</button>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+        <div class="modern-search">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search dresses..." onkeyup="searchProducts()">
+        </div>
+    </section>
+
+    <!-- DRESSES DISPLAY -->
+    <section id="dresses-display" class="dresses-display">
+        <h2 id="dresses-title" class="section-title">✨ Trendy Collection ✨</h2>
+        <div id="dresses-grid" class="dresses-grid"></div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-banner">
+        <div class="promo-content">
+            <h2>Limited Time Fashion Sale</h2>
+            <p>Get up to 50% off on selected dresses. Shop now before the collection sells out.</p>
+            <a href="cart.html"><button class="btn-primary" style="background:white;color:#5C0A2E;">View Cart</button></a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HUMUS Fashion</h3>
+                <p>Bringing elegance, confidence and comfort together.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="collections.html">Collections</a></p>
+                <p><a href="cart.html">Cart</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <p>info@humusfashion.com</p>
+                <p>+1 555 123 4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 HUMUS Fashion Wardrobe</div>
+    </footer>
+
+    <button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
